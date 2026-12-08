@@ -7,7 +7,7 @@ package careerapp;
  * used to decide what each user can access
  */
 
-/** the 2 types of users in the system */
+// the 2 types of users in the system
 public enum Role {
     STUDENT,
     CAREER_ADVISER

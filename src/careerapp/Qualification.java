@@ -7,7 +7,7 @@ package careerapp;
  * has the title institution and level
  */
 
-/** qualifications such as this course bsc software engineering */
+// qualifications such as this course bsc software engineering
 public class Qualification {
     private int qualificationId;
     private String title;

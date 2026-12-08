@@ -11,7 +11,7 @@ package careerapp;
 import java.util.ArrayList;
 import java.util.List;
 
-/** handles registering logging in and logging out */
+// handles registering logging in and logging out
 public class AccountManager {
     // holds students and advisers together because they are both users
     // SWAP when the real databse is here
