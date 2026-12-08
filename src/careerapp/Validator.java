@@ -8,7 +8,7 @@ package careerapp;
  * bad input gets rejected with a message
  */
 
-/** checks what the user typed before it is used or saved */
+// checks what the user typed before it is used or saved
 public class Validator {
 
     public static void checkNotBlank(String value, String fieldName) throws ValidationException {
@@ -16,13 +16,14 @@ public class Validator {
             throw new ValidationException(fieldName + " cannot be empty");
         }
     }
-
+    // a simple check that it has an @ and a dot
     public static void checkEmail(String email) throws ValidationException {
         checkNotBlank(email, "Email");
         if (!email.contains("@") || !email.contains(".")) {
             throw new ValidationException("Email must look like name@example.com");
         }
     }
+    // password has to be 8 or more characters
 
     public static void checkPassword(String password) throws ValidationException {
         checkNotBlank(password, "Password");

@@ -13,10 +13,14 @@ import java.util.List;
 
 /** handles registering logging in and logging out */
 public class AccountManager {
+    // holds students and advisers together because they are both users
+    // SWAP when the real databse is here
     private final List<User> users = new ArrayList<>();
+    // null means nobody is logged in
     private User currentUser;
 
     public void register(String name, String email, String password, Role role) throws ValidationException {
+// if any of these fail no account is made
         Validator.checkNotBlank(name, "Name");
         Validator.checkEmail(email);
         Validator.checkPassword(password);
@@ -35,6 +39,8 @@ public class AccountManager {
     public User login(String email, String password) throws AuthenticationException {
         User user = findByEmail(email);
         if (user == null || !user.getPassword().equals(password)) {
+            // same message for both so nobody can work out which emails have accounts
+
             throw new AuthenticationException("Email or password is incorrect");
         }
         currentUser = user;
@@ -45,7 +51,7 @@ public class AccountManager {
 
     public User getCurrentUser() { return currentUser; }
 
-    /** Returns the user with this email, or null if there isn't one. */
+    // goes through every user and gives back null if the email isnt found
     private User findByEmail(String email) {
         for (User user : users) {
             if (user.getEmail().equalsIgnoreCase(email)) {

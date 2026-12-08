@@ -7,14 +7,14 @@ package careerapp;
  * makes sure the rating is between 1 and 5
  */
 
-/** pairs a skill with a students proficiency rating */
+// 1 is beginner and 5 is expert
 public class StudentSkill {
     public static final int MIN_RATING = 1;
     public static final int MAX_RATING = 5;
 
     private final Skill skill;
     private int rating;
-
+    // checks the rating first so a bad one never gets saved
     public StudentSkill(Skill skill, int rating) throws ValidationException {
         checkRating(rating);
         this.skill = skill;

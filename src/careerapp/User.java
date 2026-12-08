@@ -11,7 +11,11 @@ public abstract class User {
     private String name;
     private String email;
     private String password;
+    // final so a student cant turn into an adviser
     private final Role role;
+
+
+// only student and career adviser use this
 
     protected User(int userId, String name, String email, String password, Role role) {
         this.userId = userId;
@@ -20,12 +24,12 @@ public abstract class User {
         this.password = password;
         this.role = role;
     }
-
+    // student and adviser each give their own answer for this
     public abstract String getDashboardName();
 
     public int getUserId() { return userId; }
     public void setUserId(int userId) { this.userId = userId; }
-
+    // the setters below check the new value before changing anything
     public String getName() { return name; }
     public void setName(String name) throws ValidationException {
         Validator.checkNotBlank(name, "Name");
