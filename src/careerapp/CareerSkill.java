@@ -4,25 +4,33 @@ student id: 2507030
 */
 package careerapp;
 
-// Matches skills level to what a certain career needs
+// Stores skill level to what a certain career needs
 public class CareerSkill {
-    private final Skill skill;
+    // what skill the career needs
+     final Skill skill;
+     // what the minimum level they need to have in the skill is
     private int requiredLevel;
 
+    // Create career skill that has a required level
     public CareerSkill(Skill skill, int requiredLevel) throws ValidationException {
         checkLevel(requiredLevel);
         this.skill = skill;
         this.requiredLevel = requiredLevel;
     }
 
+    // Returns the skill
     public Skill getSkill() { return skill; }
+    // Returns the required level
     public int getRequiredLevel() { return requiredLevel; }
 
+    // Update skill level required
     public void setRequiredLevel(int requiredLevel) throws ValidationException {
         checkLevel(requiredLevel);
         this.requiredLevel = requiredLevel;
     }
 
+
+    // Checks if the level is within the allowed range
     private static void checkLevel(int level) throws ValidationException {
         if (level < StudentSkill.MIN_RATING || level > StudentSkill.MAX_RATING) {
             throw new ValidationException("Required level must be between "

@@ -20,7 +20,7 @@ public class RecommendationTest {
         Skill design = new Skill(3, "Design");
 
         List<LearningResource> resources = new ArrayList<>();
-        resources.add(new LearningResource(1, "SQL for beginners", "https://example.com/sql", sql));
+        resources.add(new LearningResource(1, "SQL Tutorial", "https://www.w3schools.com/sql/", sql));
         resources.add(new LearningResource(2, "Design basics", "https://example.com/design", design));
 
         try {
