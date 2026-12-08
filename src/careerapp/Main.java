@@ -1,5 +1,5 @@
 package careerapp;
-
+/* Delete once tyler actually does his stuf*/
 /** temporary class for trying things out the real GUI will replace it */
 public class Main {
     public static void main(String[] args) {

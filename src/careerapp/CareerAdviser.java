@@ -1,4 +1,10 @@
 package careerapp;
+/*
+ * name yunus
+ * student id 2509986
+ * a career adviser user
+ * sends advisers to their own dashboard after they log in
+ */
 
 /** A career adviser who manages careers */
 public class CareerAdviser extends User {

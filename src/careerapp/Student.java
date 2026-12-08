@@ -4,7 +4,12 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-
+/*
+ * name yunus
+ * student id 2509986
+ * a student user
+ * stores their profile with qualifications interests preferences and skills
+ */
 /** A student user, with a profile  */
 public class Student extends User {
     private final List<Qualification> qualifications = new ArrayList<>();

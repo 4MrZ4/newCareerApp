@@ -1,5 +1,13 @@
 package careerapp;
 
+
+/*
+ * name yunus
+ * student id 2509986
+ * checks names emails and passwords before they are used
+ * bad input gets rejected with a message
+ */
+
 /** checks what the user typed before it is used or saved */
 public class Validator {
 

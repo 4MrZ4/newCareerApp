@@ -1,6 +1,11 @@
 package careerapp;
 
-/** abstract parent class for everyone who can log in. */
+/*
+ * name yunus
+ * student id 2509986
+ * parent class for everyone who can log in
+ * holds the name email password and role that students and advisers share
+ */
 public abstract class User {
     private int userId;
     private String name;
