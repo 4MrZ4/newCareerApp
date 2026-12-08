@@ -1,0 +1,25 @@
+package careerapp;
+
+/** checks what the user typed before it is used or saved */
+public class Validator {
+
+    public static void checkNotBlank(String value, String fieldName) throws ValidationException {
+        if (value == null || value.isBlank()) {
+            throw new ValidationException(fieldName + " cannot be empty");
+        }
+    }
+
+    public static void checkEmail(String email) throws ValidationException {
+        checkNotBlank(email, "Email");
+        if (!email.contains("@") || !email.contains(".")) {
+            throw new ValidationException("Email must look like name@example.com");
+        }
+    }
+
+    public static void checkPassword(String password) throws ValidationException {
+        checkNotBlank(password, "Password");
+        if (password.length() < 8) {
+            throw new ValidationException("Password must be at least 8 characters");
+        }
+    }
+}
