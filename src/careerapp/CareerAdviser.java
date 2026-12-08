@@ -6,7 +6,7 @@ package careerapp;
  * sends advisers to their own dashboard after they log in
  */
 
-// A career adviser who manages careers
+
 public class CareerAdviser extends User {
 
     public CareerAdviser(int userId, String name, String email, String password) {
