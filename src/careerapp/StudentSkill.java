@@ -1,5 +1,12 @@
 package careerapp;
 
+/*
+ * name yunus
+ * student id 2509986
+ * links a skill to the rating a student gives it
+ * makes sure the rating is between 1 and 5
+ */
+
 /** pairs a skill with a students proficiency rating */
 public class StudentSkill {
     public static final int MIN_RATING = 1;

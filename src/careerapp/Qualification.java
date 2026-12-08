@@ -1,5 +1,12 @@
 package careerapp;
 
+/*
+ * name yunus
+ * student id 2509986
+ * a qualification on a student profile
+ * has the title institution and level
+ */
+
 /** qualifications such as this course bsc software engineering */
 public class Qualification {
     private int qualificationId;

@@ -1,5 +1,13 @@
 package careerapp;
 
+
+/*
+ * name yunus
+ * student id 2509986
+ * handles registering logging in and logging out
+ * keeps track of who is logged in
+ */
+
 import java.util.ArrayList;
 import java.util.List;
 

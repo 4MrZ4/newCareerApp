@@ -1,5 +1,11 @@
 package careerapp;
 
+/*
+ * name yunus
+ * student id 2509986
+ * a single skill like java with an id and a name
+ */
+
 public class Skill {
     private int skillId;
     private final String name;
